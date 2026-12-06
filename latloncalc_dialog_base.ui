@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>LatLonCalcDialogBase</class>
+ <widget class="QDialog" name="LatLonCalcDialogBase">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>520</width><height>220</height></rect>
+  </property>
+  <property name="windowTitle">
+   <string>Calculadora Lat / Lon</string>
+  </property>
+  <layout class="QGridLayout" name="gridLayout">
+   <item row="0" column="0" colspan="5">
+    <widget class="QLabel" name="lblLatitud">
+     <property name="text"><string>&lt;b&gt;Latitud&lt;/b&gt;</string></property>
+    </widget>
+   </item>
+   <item row="1" column="0">
+    <widget class="QSpinBox" name="sbLatD">
+     <property name="suffix"><string> D</string></property>
+     <property name="maximum"><number>90</number></property>
+    </widget>
+   </item>
+   <item row="1" column="1">
+    <widget class="QSpinBox" name="sbLatM">
+     <property name="suffix"><string> M</string></property>
+     <property name="maximum"><number>59</number></property>
+    </widget>
+   </item>
+   <item row="1" column="2">
+    <widget class="QDoubleSpinBox" name="dsbLatS">
+     <property name="suffix"><string> S</string></property>
+     <property name="maximum"><double>59.990000000000002</double></property>
+    </widget>
+   </item>
+   <item row="1" column="3">
+    <widget class="QComboBox" name="cbLatH">
+     <item><property name="text"><string>N</string></property></item>
+     <item><property name="text"><string>S</string></property></item>
+    </widget>
+   </item>
+   <item row="1" column="4">
+    <widget class="QDoubleSpinBox" name="dsbLatDD">
+     <property name="suffix"><string> DD</string></property>
+     <property name="decimals"><number>6</number></property>
+     <property name="minimum"><double>-90.000000000000000</double></property>
+     <property name="maximum"><double>90.000000000000000</double></property>
+    </widget>
+   </item>
+   <item row="2" column="0" colspan="5">
+    <widget class="QLabel" name="lblLongitud">
+     <property name="text"><string>&lt;b&gt;Longitud&lt;/b&gt;</string></property>
+    </widget>
+   </item>
+   <item row="3" column="0">
+    <widget class="QSpinBox" name="sbLonD">
+     <property name="suffix"><string> D</string></property>
+     <property name="maximum"><number>180</number></property>
+    </widget>
+   </item>
+   <item row="3" column="1">
+    <widget class="QSpinBox" name="sbLonM">
+     <property name="suffix"><string> M</string></property>
+     <property name="maximum"><number>59</number></property>
+    </widget>
+   </item>
+   <item row="3" column="2">
+    <widget class="QDoubleSpinBox" name="dsbLonS">
+     <property name="suffix"><string> S</string></property>
+     <property name="maximum"><double>59.990000000000002</double></property>
+    </widget>
+   </item>
+   <item row="3" column="3">
+    <widget class="QComboBox" name="cbLonH">
+     <item><property name="text"><string>E</string></property></item>
+     <item><property name="text"><string>W</string></property></item>
+    </widget>
+   </item>
+   <item row="3" column="4">
+    <widget class="QDoubleSpinBox" name="dsbLonDD">
+     <property name="suffix"><string> DD</string></property>
+     <property name="decimals"><number>6</number></property>
+     <property name="minimum"><double>-180.000000000000000</double></property>
+     <property name="maximum"><double>180.000000000000000</double></property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
